@@ -290,6 +290,10 @@ Naast elke opname komen deze bestanden:
 - Het kan ook terwijl de live-app draait.
 - Wilt u nauwkeuriger omzetten op de processor, en mag het langer duren? Gebruik dan een groter model. Typ in een opdrachtvenster in de map: `.venv\Scripts\python -m meelezen.omzetten --model medium`
 
+### Alleen het geluid van YouTube opslaan
+
+Dubbelklik in de map `hulpmiddelen` op **youtube-naar-mp3.bat** en plak een of meer YouTube-links. De mp3 komt in dezelfde map `youtube` als hierboven. Daarna vraagt het programma of u de opname ook wilt omzetten naar tekst. Een uitzending die nog bezig is, wordt overgeslagen. Gebruik dit alleen voor het eigen kanaal van de kerk, of met toestemming van de eigenaar.
+
 ## 6. Bijbel
 
 Onder **Bijbel** in het menu staat de hele Statenvertaling. Je kunt erin bladeren (boek → hoofdstuk), vooruit en terug naar het volgende of vorige hoofdstuk, en zoeken. Typ een verwijzing, zoals `Joh 3:16` of `ps 23`, of een of meer woorden, zoals `goede herder`. De app onthoudt waar je was. Hiervoor is de complete bijbel nodig (bijbel-ophalen.bat).
